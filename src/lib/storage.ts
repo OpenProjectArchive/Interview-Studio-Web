@@ -17,7 +17,7 @@ export const emptyStore = (): Store => ({
   logs: [],
   starred: [],
   days: [],
-  lang: "ko",
+  lang: "en",
   theme: "auto",
   jobs: [],
   custom: [],
@@ -130,7 +130,7 @@ export function mergeStore(parsed: Partial<Store> | null | undefined): Store {
     logs: Array.isArray(parsed.logs) ? parsed.logs.slice(-500) : [],
     starred: Array.isArray(parsed.starred) ? parsed.starred : [],
     days: Array.isArray(parsed.days) ? parsed.days : [],
-    lang: parsed.lang === "en" ? "en" : "ko",
+    lang: parsed.lang === "ko" ? "ko" : "en",
     theme:
       parsed.theme === "light" || parsed.theme === "dark" ? parsed.theme : "auto",
     jobs: Array.isArray(parsed.jobs)

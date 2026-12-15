@@ -71,6 +71,10 @@ export default function App() {
   }, []);
 
   const lang: Lang = store.lang;
+  useEffect(() => {
+    document.documentElement.lang = lang;
+  }, [lang]);
+
   const queue = useMemo(() => buildQueue(allQuestions(store), store), [store]);
 
   const go = (next: View) => {
