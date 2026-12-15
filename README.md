@@ -4,13 +4,13 @@
 
 Practice PhD and industry interviews a few questions a day, in English or Korean.
 
-**[Start practicing →](https://openprojectarchive.github.io/Interview-Studio/)** · [Browse questions](https://openprojectarchive.github.io/Interview-Studio/#bank)
+**[Start practicing →](https://openprojectarchive.github.io/Interview-Studio-Web/)** · [Browse questions](https://openprojectarchive.github.io/Interview-Studio-Web/#bank)
 
 No account or installation required. Open the site and start with six questions a day.
 
 ## Your first practice session
 
-1. Open **[Today](https://openprojectarchive.github.io/Interview-Studio/#today)** and expand **Setup → Change**. Choose your track (PhD or Industry), market, fields, and daily goal.
+1. Open **[Today](https://openprojectarchive.github.io/Interview-Studio-Web/#today)** and expand **Setup → Change**. Choose your track (PhD or Industry), market, fields, and daily goal.
 2. Read a question and answer out loud before opening the notes.
 3. Jot down the outline of your answer, then select **Show the notes** to compare your approach with the suggested structure and follow-up questions.
 4. Rate your answer **Again**, **Hard**, **Good**, or **Easy**. The app schedules your next review based on your rating.
@@ -56,6 +56,6 @@ Open http://localhost:4321. After editing the source, run `npm run build` again.
 
 ## Deployment and license
 
-Pushing to `main` runs the build and deploys to GitHub Pages automatically. In repository **Settings → Pages**, the publishing source is **GitHub Actions**. Follow deployments in [Actions](https://github.com/OpenProjectArchive/Interview-Studio/actions).
+Pushing to `main` runs the build and deploys to GitHub Pages automatically. In repository **Settings → Pages**, the publishing source is **GitHub Actions**. Follow deployments in [Actions](https://github.com/OpenProjectArchive/Interview-Studio-Web/actions).
 
 See [LICENSE](LICENSE) for the repository license.

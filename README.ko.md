@@ -4,14 +4,14 @@
 
 하루 몇 문항씩, 한국어와 영어로 박사과정·취업 면접을 연습합니다.
 
-**[면접 연습 시작하기 →](https://openprojectarchive.github.io/Interview-Studio/)** · [질문 둘러보기](https://openprojectarchive.github.io/Interview-Studio/#bank)
+**[면접 연습 시작하기 →](https://openprojectarchive.github.io/Interview-Studio-Web/)** · [질문 둘러보기](https://openprojectarchive.github.io/Interview-Studio-Web/#bank)
 
 가입이나 설치 없이 바로 사용할 수 있습니다. 하루 여섯 문항부터 시작해 보세요.
 
 ## 처음 사용하는 방법
 
 1. 사이트 상단의 **Ko**를 눌러 한국어로 바꿉니다. 처음 방문할 때는 영어로 열리며, 선택한 언어는 다음 방문에도 유지됩니다.
-2. **[오늘의 훈련](https://openprojectarchive.github.io/Interview-Studio/#today)**에서 **설정 → 펼치기**를 누릅니다. 트랙(박사과정·취업), 면접 시장, 분야, 하루 분량을 선택합니다.
+2. **[오늘의 훈련](https://openprojectarchive.github.io/Interview-Studio-Web/#today)**에서 **설정 → 펼치기**를 누릅니다. 트랙(박사과정·취업), 면접 시장, 분야, 하루 분량을 선택합니다.
 3. 질문을 읽고, 힌트를 펼치기 전에 소리 내어 답합니다.
 4. 답변의 핵심을 메모한 뒤 **힌트 보기**를 눌러 답변 뼈대와 꼬리질문을 확인합니다.
 5. 답변이 어땠는지 **다시**, **어려움**, **괜찮음**, **쉬움** 중 하나로 평가합니다. 평가에 따라 다음 복습 시점이 정해지며, 어려웠던 질문은 더 빨리 돌아옵니다.
@@ -56,6 +56,6 @@ node scripts/serve.mjs
 
 ## 배포와 라이선스
 
-`main`에 코드를 올리면 자동으로 빌드한 뒤 GitHub Pages에 배포합니다. 저장소 **Settings → Pages**의 Source는 **GitHub Actions**입니다. 배포 상태는 [Actions](https://github.com/OpenProjectArchive/Interview-Studio/actions)에서 확인할 수 있습니다.
+`main`에 코드를 올리면 자동으로 빌드한 뒤 GitHub Pages에 배포합니다. 저장소 **Settings → Pages**의 Source는 **GitHub Actions**입니다. 배포 상태는 [Actions](https://github.com/OpenProjectArchive/Interview-Studio-Web/actions)에서 확인할 수 있습니다.
 
 라이선스는 [LICENSE](LICENSE)를 확인하세요.
