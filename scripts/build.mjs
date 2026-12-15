@@ -1,5 +1,5 @@
 import { build } from "esbuild";
-import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 
 const OUT = "dist";
 
@@ -28,6 +28,10 @@ const outputs = Object.keys(result.metafile.outputs);
 const js = outputs.find((file) => file.endsWith(".js"));
 const css = outputs.find((file) => file.endsWith(".css"));
 if (!js || !css) throw new Error("Missing JavaScript or CSS build output");
+// Older cached HTML still requests these names from the first deployment.
+// Keep them available alongside versioned assets during subsequent releases.
+await copyFile(js, `${OUT}/assets/app.js`);
+await copyFile(css, `${OUT}/assets/app.css`);
 const out = html
   .replace(
     '<script type="module" src="/src/main.tsx"></script>',
@@ -42,4 +46,5 @@ const bytes = Object.entries(result.metafile.outputs)
   .map(([f, m]) => `${f} ${(m.bytes / 1024).toFixed(1)} kB`)
   .join("\n");
 console.log(bytes);
+
 
