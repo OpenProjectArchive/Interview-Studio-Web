@@ -1,5 +1,6 @@
 import { build } from "esbuild";
 import { copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
 
 const OUT = "dist";
 
@@ -47,4 +48,24 @@ const bytes = Object.entries(result.metafile.outputs)
   .join("\n");
 console.log(bytes);
 
-
+// Also emit the question bank as JSON. The mobile app downloads this file, so a
+// question only ever gets edited here and ships to both without a store review.
+await build({
+  entryPoints: ["src/data/index.ts"],
+  bundle: true,
+  format: "esm",
+  platform: "node",
+  outfile: `${OUT}/_bank.mjs`,
+  logLevel: "silent",
+});
+const bank = await import(pathToFileURL(`${process.cwd()}/${OUT}/_bank.mjs`).href);
+const payload = {
+  schema: 1,
+  generatedAt: new Date().toISOString().slice(0, 10),
+  count: bank.QUESTIONS.length,
+  categories: bank.CATEGORIES,
+  questions: bank.QUESTIONS,
+};
+await writeFile(`${OUT}/questions.json`, JSON.stringify(payload), "utf8");
+await rm(`${OUT}/_bank.mjs`, { force: true });
+console.log(`${OUT}/questions.json ${payload.count} questions`);
